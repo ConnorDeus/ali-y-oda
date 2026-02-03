@@ -1,0 +1,40 @@
+{
+  "title": "Ali y Oda",
+  "date": "2/02/26",
+  "levelCodes": [
+    "INF"
+  ],
+  "levels": {
+    "es": "Infantil (3-6)"
+  },
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "ali_y_oda.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 6,
+  "mediaFiles": 10,
+  "totalSize": 284182,
+  "files": [
+    "ali_y_oda.jclic",
+    "ali_y_oda.jclic.js",
+    "chatgpt_image_2_feb_2026__20_04_41-resized.jpg",
+    "chatgpt_image_2_feb_2026__20_09_45-resized.jpg",
+    "chatgpt_image_2_feb_2026__20_23_35-resized.jpg",
+    "chatgpt_image_2_feb_2026__20_29_30-resized.jpg",
+    "chatgpt_image_2_feb_2026__20_35_57-resized1.jpg",
+    "favicon.ico",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json"
+  ]
+}
